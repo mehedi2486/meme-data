@@ -1,0 +1,19 @@
+{
+  "total_samples": 16992,
+  "train_samples": 11894,
+  "val_samples": 2549,
+  "test_samples": 2549,
+  "sources": {
+    "hateful_memes": 10000,
+    "memotion": 6992
+  },
+  "hateful_distribution": {
+    "0": 12005,
+    "1": 4987
+  },
+  "sentiment_distribution": {
+    "1": 8901,
+    "2": 4160,
+    "0": 3931
+  }
+}
